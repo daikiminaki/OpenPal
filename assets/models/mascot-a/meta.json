@@ -1,0 +1,11 @@
+{
+  "id": "mascot-a",
+  "displayName": "Mascot A",
+  "defaultScale": 1,
+  "defaultPosition": [0, -0.1, 0],
+  "defaultRotation": [0, 0.2, 0],
+  "idleAnimationName": "Idle",
+  "thinkingAnimationName": "Think",
+  "talkingAnimationName": "Talk",
+  "supportedStates": ["idle", "thinking", "talking", "sleeping"]
+}
